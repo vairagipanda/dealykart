@@ -1,0 +1,7 @@
+{
+  "name": "Dealykart",
+  "description": "The ultimate big, bold, and colorful e-commerce experience. Shop smart with Dealykart.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
