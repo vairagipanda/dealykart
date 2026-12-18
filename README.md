@@ -3,7 +3,7 @@
 A fast, mobile-first, iOS-friendly e-commerce web application featuring a clean royal-blue storefront UI, low-latency local cache-queue synchronization backed by Google Drive JSON storage, dynamic UPI QR payments with WhatsApp screenshot verification, an age-gated 18+ Adult Zone, and live order tracking.
 
 **Live Site:** https://dealykart1.netlify.app  
-**Creator & Maintainer:** **Bikram Mondal** ([@vairagipanda](https://github.com/vairagipanda))  
+**Designed & Developed by:** **ABikram Mondal** — [abikrammondal.com](https://abikrammondal.com) | GitHub: [@vairagipanda](https://github.com/vairagipanda)  
 **Contact / Orders WhatsApp:** `+91 8910514967`  
 **UPI ID:** `bikrammondal840@okicici`
 
@@ -103,4 +103,4 @@ npm run build
 
 ## Author
 
-Built and maintained by **Bikram Mondal** — GitHub: [@vairagipanda](https://github.com/vairagipanda)
+Designed and Developed by **ABikram Mondal** — Website: [abikrammondal.com](https://abikrammondal.com) | GitHub: [@vairagipanda](https://github.com/vairagipanda)

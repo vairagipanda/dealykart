@@ -874,8 +874,19 @@ const App: React.FC = () => {
               <span className="text-2xl">🔞</span>
               <span className="text-lg font-bold text-orange-400 font-display">ADULT ZONE</span>
             </div>
-            <p className="text-xs text-zinc-500">
+            <p className="text-xs text-zinc-500 mb-2">
               18+ Only • Discreet Packaging • Private Billing
+            </p>
+            <p className="text-xs text-zinc-500">
+              Designed and Developed by{' '}
+              <a
+                href="https://abikrammondal.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-orange-400 hover:underline font-medium"
+              >
+                ABikram Mondal
+              </a>
             </p>
           </div>
         ) : (
@@ -1002,14 +1013,14 @@ const App: React.FC = () => {
             <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
               <p>© 2026 Dealykart, Inc. All rights reserved.</p>
               <p>
-                Powered by{' '}
+                Designed and Developed by{' '}
                 <a
-                  href="https://www.turtbit.com"
+                  href="https://abikrammondal.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#1664F6] hover:underline"
+                  className="text-[#1664F6] hover:underline font-medium"
                 >
-                  Turtbit
+                  ABikram Mondal
                 </a>
               </p>
             </div>
